@@ -1,0 +1,7 @@
+br\com\sosescolar\test\CucumberTestRunner.class
+br\com\sosescolar\test\DenunciaRepository.class
+br\com\sosescolar\test\DenunciaDTO.class
+br\com\sosescolar\test\DenunciaService.class
+br\com\sosescolar\test\MockDenunciaRepository.class
+br\com\sosescolar\test\Denuncia.class
+br\com\sosescolar\test\DenunciaSteps.class
